@@ -1,6 +1,6 @@
 # Command Center — Proyecto Modular (Vue 3 + Vite + Vue Router + Tailwind CSS)
 
-Versión modularizada del **Centro de Mando** y sus 18 herramientas/guías en una sola aplicación SPA desplegable en Vercel.
+Versión modularizada del **DSI Academy** y sus 18 herramientas/guías en una sola aplicación SPA desplegable en Vercel.
 
 ## Requisitos y ejecución
 
@@ -40,9 +40,9 @@ Command-Center/
     │   └── useGuiaViva.js            # Lógica compartida por las 5 «Guías vivas»
     ├── components/
     │   ├── HomeCard.vue              # Tarjeta de acceso a módulo en el Home (Tailwind)
-    │   └── BackToHome.vue            # Botón discreto «← Centro de Mando» en cada módulo
+    │   └── BackToHome.vue            # Botón discreto «← DSI Academy» en cada módulo
     ├── data/
-    │   └── homeCards.js              # Metadatos de las 18 tarjetas del Centro de Mando
+    │   └── homeCards.js              # Metadatos de las 18 tarjetas del DSI Academy
     ├── views/
     │   └── HomeView.vue              # Vista principal (_Centro_de_Mando.html) en Tailwind
     └── modules/
@@ -96,7 +96,7 @@ Command-Center/
      component: () => import('../modules/<categoria>/MiHerramientaView.vue'),
    }
    ```
-3. Añade un objeto en `src/data/homeCards.js` con `id`, `to: '/mi-herramienta'`, `color`, `colorSoft`, `icon`, `num`, `title`, `description`, `tags` y `bloques`. Aparecerá automáticamente en el Centro de Mando.
+3. Añade un objeto en `src/data/homeCards.js` con `id`, `to: '/mi-herramienta'`, `color`, `colorSoft`, `icon`, `num`, `title`, `description`, `tags` y `bloques`. Aparecerá automáticamente en el DSI Academy.
 
 ## Despliegue en Vercel
 

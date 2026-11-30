@@ -8,7 +8,7 @@ const FAVICON =
   "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>"
 
 usePageEnv({
-  title: 'Centro de Mando — Hub de Aprendizaje & Soluciones',
+  title: 'DSI Academy — Hub de Aprendizaje & Soluciones',
   htmlClass: ['tw:scroll-smooth'],
   bodyClass: [
     'tw-page',
@@ -135,7 +135,7 @@ const categoryCounts = computed(() => {
           <div>
             <div class="tw:flex tw:items-center tw:gap-2">
               <span class="tw:font-cm-display tw:text-base tw:font-extrabold tw:tracking-tight tw:text-cm-text sm:tw:text-lg">
-                Centro de Mando
+                DSI Academy
               </span>
               <span
                 class="tw:inline-flex tw:items-center tw:gap-1 tw:rounded-full tw:border tw:border-emerald-500/30 tw:bg-emerald-500/10 tw:px-2 tw:py-0.5 tw:font-cm-mono tw:text-[10px] tw:font-semibold tw:text-emerald-400"
@@ -412,7 +412,7 @@ const categoryCounts = computed(() => {
       <!-- Clean Footer -->
       <footer class="tw:mt-16 tw:pb-8 tw:text-center tw:font-cm-mono tw:text-xs tw:text-cm-faint">
         <p class="tw:m-0">
-          Centro de Mando · DSI IA &amp; Automatización · Sistema Modular Unificado
+          DSI Academy · Centro de Mando · Sistema Modular Unificado
         </p>
       </footer>
     </main>
