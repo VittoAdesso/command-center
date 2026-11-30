@@ -200,6 +200,8 @@ const categoryCounts = computed(() => {
 
         <!-- Subtitle -->
         <p class="tw:mx-auto tw:mt-0 tw:mb-8 tw:max-w-2xl tw:text-base tw:leading-relaxed tw:text-cm-dim sm:tw:text-lg">
+          Centro de Formación y Conocimiento Tecnológico.
+          Aprende, especialízate y desarrolla tus capacidades tecnológicas. Un ecosistema integral de formación, conocimiento y excelencia técnica para la DSI de IMA Ibérica.
           Accede al repositorio integral de guías interactivas, rutas oficiales de certificación, patrones cloud y
           manuales de automatización para perfiles técnicos.
         </p>
