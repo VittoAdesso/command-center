@@ -353,4 +353,42 @@ export const homeCards = [
     tags: ['Sin Delegación', 'SharePoint Lists', 'Concurrent()', 'Auditor en Vivo'],
     bloques: '6 herramientas interactivas integradas',
   },
+
+  // ── 19. Biblioteca Maestra de Prompts ──────────────────────────────────
+  {
+    id: 'biblioteca-prompts',
+    to: '/biblioteca-prompts',
+    legacyHref: 'biblioteca_maestra_de_prompts_v2_0.html',
+    category: 'copilot',
+    categoryLabel: 'Copilot & IA',
+    color: '#2563eb',
+    colorSoft: 'rgba(37, 99, 235, 0.12)',
+    icon: '🧰',
+    num: 'Guía 19',
+    badge: 'Catálogo v2.0',
+    title: 'Biblioteca Maestra de Prompts',
+    description:
+      'Catálogo operativo de prompts DSI con buscador Ctrl+K, variables interactivas rellenables, Radar Semanal Copilot, backlog, gobernanza y prompts personales.',
+    tags: ['Prompts DSI', 'Variables en Vivo', 'Radar Semanal', 'Favoritos & JSON'],
+    bloques: '55+ prompts · Editor y variables interactivas',
+  },
+
+  // ── 20. WebCAD Studio 2D ───────────────────────────────────────────────
+  {
+    id: 'webcad-studio',
+    to: '/webcad-studio',
+    legacyHref: 'webcad_studio_dise_o_cad_2d.html',
+    category: 'dev',
+    categoryLabel: 'Arquitectura & Dev',
+    color: '#06b6d4',
+    colorSoft: 'rgba(6, 182, 212, 0.12)',
+    icon: '📐',
+    num: 'Guía 20',
+    badge: 'Studio 2D',
+    title: 'WebCAD Studio · Diseño 2D',
+    description:
+      'Estudio CAD 2D interactivo en navegador con sistema de capas, OSNAP, modo orto, línea de comandos CAD, pinzamientos y exportación real a DXF, JSON y PNG.',
+    tags: ['Canvas 2D', 'Capas & OSNAP', 'Exportación DXF', 'Comandos CAD'],
+    bloques: 'Herramienta interactiva · Exportación AutoCAD DXF',
+  },
 ]

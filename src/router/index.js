@@ -125,6 +125,18 @@ const routes = [
     component: () =>
       import('../modules/power-apps-alto-volumen/PowerAppsAltoVolumenView.vue'),
   },
+  {
+    path: '/biblioteca-prompts',
+    name: 'biblioteca-prompts',
+    alias: ['/biblioteca_maestra_de_prompts_v2_0.html', '/biblioteca-prompts.html'],
+    component: () => import('../modules/prompts-library/PromptsLibraryView.vue'),
+  },
+  {
+    path: '/webcad-studio',
+    name: 'webcad-studio',
+    alias: ['/webcad_studio_dise_o_cad_2d.html', '/webcad-studio.html'],
+    component: () => import('../modules/webcad/WebCADStudioView.vue'),
+  },
 
   // Alias del propio archivo Home original
   {

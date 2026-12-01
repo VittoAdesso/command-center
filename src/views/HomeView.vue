@@ -206,7 +206,7 @@ const categoryCounts = computed(() => {
         <!-- Stats Chips Row -->
         <div class="tw:mb-10 tw:grid tw:grid-cols-2 tw:gap-2.5 sm:tw:grid-cols-4 sm:tw:gap-3">
           <div class="tw:rounded-xl tw:border tw:border-cm-border-soft tw:bg-cm-card/70 tw:p-3 tw:backdrop-blur-sm">
-            <div class="tw:font-cm-display tw:text-xl tw:font-bold tw:text-cm-text">18</div>
+            <div class="tw:font-cm-display tw:text-xl tw:font-bold tw:text-cm-text">{{ homeCards.length }}</div>
             <div class="tw:font-cm-mono tw:text-[11px] tw:text-cm-faint">Guías Especializadas</div>
           </div>
           <div class="tw:rounded-xl tw:border tw:border-cm-border-soft tw:bg-cm-card/70 tw:p-3 tw:backdrop-blur-sm">
@@ -214,7 +214,7 @@ const categoryCounts = computed(() => {
             <div class="tw:font-cm-mono tw:text-[11px] tw:text-cm-faint">Módulos &amp; Retos</div>
           </div>
           <div class="tw:rounded-xl tw:border tw:border-cm-border-soft tw:bg-cm-card/70 tw:p-3 tw:backdrop-blur-sm">
-            <div class="tw:font-cm-display tw:text-xl tw:font-bold tw:text-cm-text">4 Áreas</div>
+            <div class="tw:font-cm-display tw:text-xl tw:font-bold tw:text-cm-text">{{ categories.length - 1 }} Áreas</div>
             <div class="tw:font-cm-mono tw:text-[11px] tw:text-cm-faint">Especialización Tech</div>
           </div>
           <div class="tw:rounded-xl tw:border tw:border-cm-border-soft tw:bg-cm-card/70 tw:p-3 tw:backdrop-blur-sm">
@@ -411,7 +411,7 @@ const categoryCounts = computed(() => {
       <!-- Clean Footer -->
       <footer class="tw:mt-16 tw:pb-8 tw:text-center tw:font-cm-mono tw:text-xs tw:text-cm-faint">
         <p class="tw:m-0">
-          DSI Academy · Centro de Mando · Sistema Modular Unificado
+          DSI Academy · Centro de Mando · Sistema Modular Unificado - IMA Ibérica
         </p>
       </footer>
     </main>

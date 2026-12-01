@@ -17,6 +17,8 @@
 @source '../modules/sap-rpa';
 @source '../modules/ts-vitest';
 @source '../modules/power-apps-alto-volumen';
+@source '../modules/prompts-library';
+@source '../modules/webcad';
 
 /* ── Sistema de Diseño Global Unificado (Centro de Mando) ───────────────── */
 
