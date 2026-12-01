@@ -23,11 +23,11 @@ usePageEnv({
     'tw:antialiased',
     'tw:[transition:background_.25s,color_.25s]',
   ],
-  bodyAttrs: { 'data-theme': 'dark' },
+  bodyAttrs: { 'data-theme': 'ligth' },
   favicon: FAVICON,
 })
 
-const theme = ref('dark')
+const theme = ref('light')
 const activeCategory = ref('all')
 const searchQuery = ref('')
 const showDirectory = ref(false)
