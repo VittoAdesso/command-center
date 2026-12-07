@@ -1,0 +1,40 @@
+export default {
+  "slug": "gestion-incidencias-itil",
+  "legacyFile": "gestion-incidencias-itil-IMA.html",
+  "badgeFam": "SOPORTE · ITIL",
+  "eyebrow": "Centro de Formación · Soporte de TI · Nivel inicial",
+  "title": "Gestión de incidencias: guía básica de ITIL",
+  "titleHtml": "Gestión de incidencias: <span>guía básica de ITIL</span>",
+  "subtitle": "Aprende a registrar una falla, estimar su prioridad, escalarla y verificar que el servicio esté restablecido. Esta guía formativa no sustituye el procedimiento interno ni establece compromisos de servicio.",
+  "jumps": [
+    {
+      "href": "#conceptos",
+      "label": "Conceptos"
+    },
+    {
+      "href": "#ciclo",
+      "label": "Ciclo de vida"
+    },
+    {
+      "href": "#prioridad",
+      "label": "Prioridad"
+    },
+    {
+      "href": "#ticket",
+      "label": "Plantilla de ticket"
+    },
+    {
+      "href": "#graves",
+      "label": "Incidencias graves"
+    },
+    {
+      "href": "#cierre",
+      "label": "Cierre y seguimiento"
+    },
+    {
+      "href": "#fuentes",
+      "label": "Referencias"
+    }
+  ],
+  "bodyHtml": "<section id=\"conceptos\" aria-labelledby=\"conceptos-titulo\"><h2 id=\"conceptos-titulo\">1. Conceptos clave</h2><dl class=\"concepts\">\n<div><dt>Incidencia</dt><dd>Una interrupción no planificada de un servicio, o una bajada de su calidad. Ejemplo: una troncal caída o un servidor lento.</dd></div>\n<div><dt>Petición de servicio</dt><dd>Algo que el usuario solicita y que es normal y previsto. Ejemplo: crear un usuario o instalar un programa.</dd></div>\n<div><dt>Problema</dt><dd>La causa real o potencial de una o varias incidencias. Se investiga para reducir el riesgo de que se repitan.</dd></div>\n<div><dt>Objetivo de la gestión de incidencias</dt><dd>Reducir el impacto negativo restableciendo el servicio normal lo antes posible.</dd></div>\n<div><dt>SLA</dt><dd>Acuerdo de nivel de servicio. Describe los compromisos aplicables y puede incluir objetivos de respuesta y resolución.</dd></div>\n</dl>\n<div class=\"nota\">Restablecer el servicio no es lo mismo que encontrar la causa. No esperes a identificar la causa raíz para restablecer el servicio si existe una alternativa autorizada. La investigación puede continuar por separado.</div></section>\n\n<section id=\"ciclo\" aria-labelledby=\"ciclo-titulo\"><h2 id=\"ciclo-titulo\">2. Ciclo de vida de una incidencia</h2><ol>\n<li><b>Registrar:</b> abrir el ticket con todos los datos.</li>\n<li><b>Clasificar:</b> asignar tipo y servicio afectado (red, telefonía, servidores, etc.).</li>\n<li><b>Priorizar:</b> según impacto y urgencia.</li>\n<li><b>Diagnosticar:</b> confirmar los síntomas y buscar una solución o alternativa provisional.</li>\n<li><b>Escalar:</b> pasarla al equipo o nivel que corresponda si no se puede resolver.</li>\n<li><b>Resolver:</b> aplicar la solución y comprobar que el servicio funciona.</li>\n<li><b>Cerrar:</b> registrar la verificación y cerrar según el procedimiento vigente.</li></ol></section>\n\n<section id=\"prioridad\" aria-labelledby=\"prioridad-titulo\"><h2 id=\"prioridad-titulo\">3. Cómo se decide la prioridad</h2>\n<p>La prioridad no depende de quién llegó primero, sino de dos factores:</p>\n<ul><li><b>Impacto:</b> qué servicios y procesos están afectados, y a cuántas personas.</li>\n<li><b>Urgencia:</b> cuánto puede esperar la atención sin que aumente el impacto.</li></ul>\n<div class=\"scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Matriz ilustrativa de prioridad\"><table><caption>Ejemplo de prioridad según impacto y urgencia</caption><thead>\n<tr><th scope=\"col\">Impacto</th><th scope=\"col\">Urgencia alta</th><th scope=\"col\">Urgencia media</th><th scope=\"col\">Urgencia baja</th></tr></thead><tbody>\n<tr><th scope=\"row\">Impacto alto</th><td>P1 Crítica</td><td>P2 Alta</td><td>P3 Media</td></tr>\n<tr><th scope=\"row\">Impacto medio</th><td>P2 Alta</td><td>P3 Media</td><td>P4 Baja</td></tr>\n<tr><th scope=\"row\">Impacto bajo</th><td>P3 Media</td><td>P4 Baja</td><td>P4 Baja</td></tr>\n</tbody></table></div>\n<div class=\"nota\">Matriz ilustrativa. Aplica la matriz interna vigente y consulta por separado los compromisos del SLA.</div>\n<p><b>Ejemplos:</b> si una falla de la troncal SIP deja a todo el centro de contacto sin llamadas y no hay alternativa, sería P1 en esta matriz. Un teléfono sin registrar puede tener menor prioridad si la persona puede usar otro canal.</p></section>\n\n<section id=\"ticket\" aria-labelledby=\"ticket-titulo\"><h2 id=\"ticket-titulo\">4. Qué debe tener un buen ticket</h2><ul>\n<li>Quién la reporta y cómo ponerse en contacto por un canal corporativo.</li>\n<li>Qué ocurre exactamente, con el mensaje de error si existe.</li>\n<li>Desde cuándo y con qué frecuencia ocurre.</li>\n<li>A quién afecta: una persona, un equipo o todos.</li>\n<li>Qué servicio, equipo o sistema está implicado.</li>\n<li>Qué se ha probado ya y el resultado.</li>\n<li>Capturas o registros útiles, sin contraseñas, tokens ni datos personales innecesarios.</li></ul>\n<pre><code>Resumen: [Servicio] + [síntoma] en una línea\nAfectados: [cuántos y quiénes]\nDesde: [fecha y hora]\nImpacto / Urgencia: [alto, medio o bajo]\nPasos ya probados: [lista]\nContacto: [nombre y medio corporativo]\nSiguiente paso: [equipo responsable y acción pendiente]</code></pre><details class=\"nota\"><summary><strong>Práctica: registra y prioriza un caso de ejemplo</strong></summary><p>No entran llamadas al centro de contacto desde las 09:10. Las llamadas internas funcionan y no hay un canal alternativo para atender llamadas externas. Redacta el resumen, anota el alcance y estima la prioridad usando la matriz de la guía.</p><p><strong>Respuesta orientativa:</strong> «Telefonía: no entran llamadas al centro de contacto». Impacto y urgencia altos (P1 en el ejemplo). Escala sin esperar a confirmar la causa técnica y registra el resultado de una llamada entrante de prueba antes del cierre.</p></details></section>\n\n<section id=\"graves\" aria-labelledby=\"graves-titulo\"><h2 id=\"graves-titulo\">5. Incidencias graves</h2>\n<p>Si el impacto es significativo para un servicio crítico o para la operación, sigue el procedimiento interno de incidencias graves. Según los roles y canales definidos:</p>\n<ul><li>Avisar enseguida a quien corresponda, sin esperar a tener todos los datos.</li>\n<li>Designar a una persona que coordine y a otra que comunique el estado.</li>\n<li>Dar actualizaciones periódicas, aunque sea para decir que se sigue investigando.</li>\n<li>Al terminar, revisar qué pasó y qué se puede mejorar.</li></ul></section>\n\n<section id=\"cierre\" aria-labelledby=\"cierre-titulo\"><h2 id=\"cierre-titulo\">6. Cierre y seguimiento</h2><ul>\n<li>Si varios reportes corresponden a la misma falla, vincúlalos al ticket principal. Si la falla reaparece después del cierre, relaciona el nuevo ticket con el anterior según el procedimiento.</li>\n<li>Anota cada acción, para que cualquier compañero pueda continuar.</li>\n<li>Antes de cerrar, registra cómo se verificó la recuperación. Si no fue posible confirmarla con el usuario, sigue los criterios de cierre internos.</li>\n<li>Si la falla se repite, escala la investigación de la causa y vincula los tickets relacionados.</li>\n<li>Guarda las soluciones que funcionan para reutilizarlas.</li></ul></section>\n\n<section id=\"fuentes\" aria-labelledby=\"fuentes-titulo\"><h2 id=\"fuentes-titulo\">7. Referencias</h2><p>Las referencias se abren en otra pestaña y están en inglés. La ficha de PeopleCert describe el módulo oficial; la guía de ManageEngine es material complementario, no una política interna.</p><ul><li><a href=\"https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-incident-management-3684\" target=\"_blank\" rel=\"noopener\">PeopleCert: ficha oficial de ITIL 4 Practitioner: Incident Management</a></li><li><a href=\"https://www.manageengine.com/uk/products/service-desk/itil-incident-management-guide.html\" target=\"_blank\" rel=\"noopener\">ManageEngine: guía complementaria sobre el ciclo de una incidencia</a></li></ul></section>"
+}

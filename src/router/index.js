@@ -138,6 +138,56 @@ const routes = [
     component: () => import('../modules/webcad/WebCADStudioView.vue'),
   },
 
+  // ── Sistemas e Infraestructura (10) ─────────────────────────────────────────
+  ...[
+    ['actualizaciones-parches', 'actualizaciones-parches-IMA.html'],
+    ['backup-monitorizacion', 'backup-monitorizacion-basico-IMA.html'],
+    ['cmd-bash', 'cmd-bash-basico-IMA.html'],
+    ['powershell-basico', 'powershell-basico-IMA.html'],
+    ['linux-usuarios-permisos', 'linux-usuarios-permisos-IMA.html'],
+    ['windows-server-ad', 'windows-server-ad-basico-IMA.html'],
+    ['proxmox-basico', 'proxmox-basico.html'],
+    ['vmware-basico', 'vmware-basico-IMA.html'],
+    ['virtualizacion-cluster-ha', 'virtualizacion-cluster-ha-IMA.html'],
+    ['redes-basicas', 'redes-basicas-IMA.html'],
+  ].map(([slug, legacy]) => ({
+    path: `/sistemas/${slug}`,
+    name: `sistemas-${slug}`,
+    alias: [`/${legacy}`, `/${slug}.html`],
+    component: () => import('../modules/guias-ima/GuiaDocumentoView.vue'),
+    props: { slug },
+  })),
+
+  // ── Telefonía y VoIP (6) ────────────────────────────────────────────────────
+  ...[
+    ['redes-telefonia-ips-vpn', 'redes-telefonia-ips-vpn-IMA.html'],
+    ['telefonia-avaya', 'telefonia-avaya-basico-IMA.html'],
+    ['telefonia-arquitectura-pro', 'telefonia-arquitectura-pro.html'],
+    ['diagnostico-sip-voip', 'diagnostico-sip-voip-IMA.html'],
+    ['wireshark-voip', 'wireshark-voip-IMA.html'],
+    ['teams-admin', 'teams-admin-basico-IMA.html'],
+  ].map(([slug, legacy]) => ({
+    path: `/telefonia/${slug}`,
+    name: `telefonia-${slug}`,
+    alias: [`/${legacy}`, `/${slug}.html`],
+    component: () => import('../modules/guias-ima/GuiaDocumentoView.vue'),
+    props: { slug },
+  })),
+
+  // ── Seguridad y Soporte TI (4) ──────────────────────────────────────────────
+  ...[
+    ['seguridad-basica', 'seguridad-basica-IMA.html'],
+    ['contrasenas-keepass', 'contrasenas-keepass-IMA.html'],
+    ['gestion-incidencias-itil', 'gestion-incidencias-itil-IMA.html'],
+    ['glpi-guia', 'glpi-guia-IMA.html'],
+  ].map(([slug, legacy]) => ({
+    path: `/soporte/${slug}`,
+    name: `soporte-${slug}`,
+    alias: [`/${legacy}`, `/${slug}.html`],
+    component: () => import('../modules/guias-ima/GuiaDocumentoView.vue'),
+    props: { slug },
+  })),
+
   // Alias del propio archivo Home original
   {
     path: '/_Centro_de_Mando.html',

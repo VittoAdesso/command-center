@@ -2,7 +2,7 @@
 import { ref, watch, onMounted, nextTick } from 'vue'
 import { usePageEnv } from '../../composables/usePageEnv'
 import { useModuleScript } from '../../composables/useModuleScript'
-import { getInfraGuide } from './infraRegistry'
+import { getInfraGuide } from './guiaRegistry'
 
 const props = defineProps({
   slug: { type: String, required: true },
