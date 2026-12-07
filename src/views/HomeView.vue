@@ -8,7 +8,7 @@ const FAVICON =
   "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>"
 
 usePageEnv({
-  title: 'DSI Academy — Hub de Aprendizaje & Soluciones',
+  title: 'DSI Academy',
   htmlClass: ['tw:scroll-smooth'],
   bodyClass: [
     'tw-page',

@@ -1,6 +1,6 @@
 # Command Center — Proyecto Modular (Vue 3 + Vite + Vue Router + Tailwind CSS)
 
-Versión modularizada del **DSI Academy - IMA Ibérica** y sus 18 herramientas/guías en una sola aplicación SPA desplegable en Vercel.
+Versión modularizada del **DSI & SSGG Academy - IMA Ibérica** y sus 18 herramientas/guías en una sola aplicación SPA desplegable en Vercel.
 
 ## Requisitos y ejecución
 
