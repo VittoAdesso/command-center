@@ -660,7 +660,6 @@ useGuiaViva(rootRef, {
     <p style="background:rgba(255,177,61,0.1);border-left:3px solid #ffb13d;border-radius:8px;padding:12px 16px;margin-bottom:18px;color:var(--text);font-size:13.5px;line-height:1.6;"><strong style="color:#ffb13d;">Las funciones de arrays dinámicos (FILTER, SORT, UNIQUE, SEQUENCE) y XLOOKUP requieren Excel 365 o Excel 2021+. Copilot en Excel requiere licencia M365 Copilot.</strong></p>
     <span class="section-label">Estado de la guía</span>
     <p style="color:var(--text-dim);margin:6px 0 18px;">5 bloques completos: tablas formateadas, rangos con nombre, validación y atajos; XLOOKUP, IFS, SUMIFS/COUNTIFS, fórmulas de texto/fecha y arrays dinámicos; tablas dinámicas, Power Query y Power Pivot; Excel en el ecosistema (Excel vs Power BI, Power Automate, Copilot, buenas prácticas); y el bloque de fórmulas que dan guerra — BUSCARV explicado parámetro a parámetro, SI.ERROR, SUMAPRODUCTO, INDICE+COINCIDIR, fórmulas anidadas y Copilot en profundidad.</p>
-    <p>5/5 bloques.</p>
   </div>
 </footer>
   </div>

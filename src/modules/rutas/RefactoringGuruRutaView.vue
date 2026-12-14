@@ -37,7 +37,7 @@ import { M } from './data/refactoringGuruRutaData'
       >índice de ejemplos</a>). Si trabajas en otro lenguaje, usa los diagramas y adapta la idea.
     </div>
     <footer class="tw:text-[0.88rem] tw:text-ruta-mut">
-      <p>Revisa los enlaces cada trimestre. Última verificación: 13 de noviembre de 2026.</p>
+      <strong>Created by Vittorio ADESSO</strong>
     </footer>
   </RutaModule>
 </template>

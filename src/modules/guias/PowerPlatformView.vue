@@ -637,7 +637,7 @@ useGuiaViva(rootRef, {
     <span class="section-label">Estado de la guía</span>
     <p style="color:var(--text-dim); margin:6px 0 18px;">Los 4 bloques están construidos y validados contra las rutas oficiales de Microsoft Learn (base del examen PL-900). Power Automate queda fuera de este archivo a propósito — tiene su propio archivo dedicado en Centro de Mando.</p>
     <p>Esta guía sintetiza y enlaza la documentación oficial de Microsoft Learn; no la sustituye. Todo el contenido está redactado de cero a partir de las rutas y módulos citados — usa los enlaces para verificar o profundizar en cualquier punto.</p>
-    <br>Created by: Vittorio ADESSO</br>
+    <br><strong>Created by: Vittorio ADESSO</strong></br>
   </footer>
 
 </main>

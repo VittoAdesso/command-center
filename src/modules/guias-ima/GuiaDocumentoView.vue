@@ -158,8 +158,8 @@ useModuleScript(rootRef, ({ on }) => {
     <footer v-if="guide" class="infra-foot">
       <div class="infra-wrap infra-foot-bar">
         <div class="infra-foot-brand">
-          <strong>Vittorio ADESSO</strong>
           <small>DSI · IA y Automatización | IMA Ibérica</small>
+          <strong>Vittorio ADESSO</strong>
         </div>
         <span class="infra-foot-tag">Centro de Formación · {{ guide.title }}</span>
       </div>

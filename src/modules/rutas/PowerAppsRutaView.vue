@@ -58,6 +58,7 @@ import { M } from './data/powerAppsRutaData'
       <p>
         Revisa los enlaces cada trimestre: Power Apps cambia con frecuencia (Copilot, nuevo Studio, licencias). Última verificación: 13 de noviembre de 2026.
       </p>
+      <strong>Created by: Vittorio ADESSO</strong>
     </footer>
   </RutaModule>
 </template>

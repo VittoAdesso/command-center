@@ -212,6 +212,7 @@ usePageEnv({
     <div class="line"></div>
     HOJA DE RUTA · MICROSOFT LEARN · ENLACES OFICIALES VERIFICADOS<br>
     De power-user de IA a especialista en Copilot &amp; Copilot Studio
+    <strong>Created by Vittorio ADESSO</strong>
   </footer>
 
 </div>
