@@ -6,7 +6,7 @@ import HomeCard from '../components/HomeCard.vue'
 import imaLogoBlanco from '../assets/ima-iberica-blanco.png'
 import imaLogoColor from '../assets/ima-iberica-logo.png'
 
-const FAVICON = imaLogoColor
+const FAVICON = '/favicon.svg'
 
 usePageEnv({
   title: 'DSI Academy — Centro de Mando',
