@@ -174,7 +174,10 @@ const categoryCounts = computed(() => {
             class="tw:h-8 tw:w-auto tw:object-contain sm:tw:h-9"
           >
 
-          <!-- Theme Switcher -->
+         
+
+          <div class="tw:hidden tw:h-6 tw:w-px tw:bg-cm-border-soft sm:tw:block" />
+           <!-- Theme Switcher -->
           <button
             id="themeToggle"
             type="button"
@@ -184,8 +187,6 @@ const categoryCounts = computed(() => {
           >
             <span aria-hidden="true">{{ theme === 'dark' ? '🌙' : '☀️' }}</span>
           </button>
-
-          <div class="tw:hidden tw:h-6 tw:w-px tw:bg-cm-border-soft sm:tw:block" />
         </div>
       </div>
     </header>
