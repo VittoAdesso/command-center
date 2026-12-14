@@ -2,42 +2,36 @@
 <header
   class="tw:sticky tw:top-0 tw:z-40 tw:border-b tw:border-cm-border-soft tw:backdrop-blur-xl tw:[background:color-mix(in_srgb,var(--cm-bg)_82%,transparent)]"
 >
-  <div class="tw:mx-auto tw:flex tw:max-w-7xl tw:items-center tw:justify-between tw:px-4 tw:py-3 sm:tw:px-6">
-    <!-- Logo & Branding (Co-branding IMA Ibérica + DSI Academy) -->
-    <div class="tw:flex tw:items-center tw:gap-3.5 sm:tw:gap-4">
-      <!-- Logo Corporativo IMA Ibérica -->
+  <div class="tw:mx-auto tw:flex tw:max-w-7xl tw:items-center tw:justify-between tw:px-4 tw:py-3 tw:sm:px-6">
+    <!-- Logo IMA Ibérica & DSI Academy Branding -->
+    <div class="tw:flex tw:items-center tw:gap-3.5">
       <img
         :src="currentLogo"
-        alt="IMA Ibérica Asistencia - Grupo IMA"
-        class="tw:h-8 tw:w-auto tw:object-contain tw:transition-opacity tw:duration-200 sm:tw:h-9"
-      >
+        alt="IMA Ibérica Asistencia"
+        :style="logoStyle"
+      />
 
       <!-- Separador vertical elegante -->
-      <div class="tw:h-7 tw:w-[1px] tw:bg-cm-border-soft" aria-hidden="true" />
+      <div
+        style="height: 28px; width: 1px; background-color: currentColor; opacity: 0.2;"
+        aria-hidden="true"
+      />
 
-      <!-- Identidad DSI Academy -->
-      <div class="tw:flex tw:items-center tw:gap-2.5">
-        <div
-          class="tw:hidden tw:h-8 tw:w-8 tw:items-center tw:justify-center tw:rounded-lg tw:border tw:border-cm-border tw:bg-cm-elev tw:text-sm tw:shadow-sm xs:tw:flex sm:tw:flex"
-        >
-          📡
+      <div>
+        <div class="tw:flex tw:items-center tw:gap-2">
+          <span class="tw:font-cm-display tw:text-base tw:font-extrabold tw:tracking-tight tw:text-cm-text sm:tw:text-lg">
+            DSI Academy
+          </span>
+          <span
+            class="tw:inline-flex tw:items-center tw:gap-1 tw:rounded-full tw:border tw:border-emerald-500/30 tw:bg-emerald-500/10 tw:px-2 tw:py-0.5 tw:font-cm-mono tw:text-[10px] tw:font-semibold tw:text-emerald-400"
+          >
+            <span class="tw:h-1.5 tw:w-1.5 tw:animate-pulse tw:rounded-full tw:bg-emerald-400" />
+            ONLINE
+          </span>
         </div>
-        <div>
-          <div class="tw:flex tw:items-center tw:gap-2">
-            <span class="tw:font-cm-display tw:text-sm tw:font-extrabold tw:tracking-tight tw:text-cm-text sm:tw:text-base">
-              DSI Academy
-            </span>
-            <span
-              class="tw:inline-flex tw:items-center tw:gap-1 tw:rounded-full tw:border tw:border-emerald-500/30 tw:bg-emerald-500/10 tw:px-2 tw:py-0.5 tw:font-cm-mono tw:text-[9px] tw:font-semibold tw:text-emerald-400"
-            >
-              <span class="tw:h-1.5 tw:w-1.5 tw:animate-pulse tw:rounded-full tw:bg-emerald-400" />
-              ONLINE
-            </span>
-          </div>
-          <p class="tw:m-0 tw:hidden tw:font-cm-mono tw:text-[10px] tw:text-cm-faint md:tw:block">
-            HUB TÉCNICO DE IA &amp; AUTOMATIZACIÓN
-          </p>
-        </div>
+        <p class="tw:m-0 tw:hidden tw:font-cm-mono tw:text-[10px] tw:text-cm-faint sm:tw:block">
+          DSI · HUB TÉCNICO DE IA &amp; AUTOMATIZACIÓN
+        </p>
       </div>
     </div>
 
@@ -300,13 +294,13 @@
     </div>
   </section>
 
-  <!-- Clean Footer con Logo Corporativo -->
+  <!-- Clean Footer con Logo Corporativo Real -->
   <footer class="tw:mt-16 tw:flex tw:flex-col tw:items-center tw:justify-center tw:gap-3 tw:pb-8 tw:text-center tw:font-cm-mono tw:text-xs tw:text-cm-faint">
     <img
       :src="currentLogo"
       alt="IMA Ibérica Asistencia"
-      class="tw:h-7 tw:w-auto tw:opacity-75 tw:transition-opacity hover:tw:opacity-100"
-    >
+      :style="{ ...logoStyle, height: '32px', opacity: 0.85 }"
+    />
     <p class="tw:m-0">
       DSI Academy · Centro de Mando · Sistema Modular Unificado - IMA Ibérica
     </p>
