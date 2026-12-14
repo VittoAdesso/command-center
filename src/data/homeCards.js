@@ -10,8 +10,8 @@ export const categories = [
   { id: 'rpa', label: 'Automatización & RPA', count: 4, icon: '🔄' },
   { id: 'dev', label: 'Arquitectura & Dev', count: 6, icon: '💻' },
   { id: 'sistemas', label: 'Sistemas & Infra', count: 11, icon: '🖥️' },
-  { id: 'telefonia', label: 'Telefonía & VoIP', count: 6, icon: '☎️' },
-  { id: 'seguridad-soporte', label: 'Seguridad & Soporte', count: 4, icon: '🛡️' },
+  { id: 'telefonia', label: 'Telefonía & VoIP', count: 7, icon: '☎️' },
+  { id: 'seguridad-soporte', label: 'Seguridad & Soporte', count: 5, icon: '🛡️' },
   { id: 'ssgg', label: 'Servicios Generales', count: 2, icon: '🏢' },
 ]
 
@@ -810,5 +810,41 @@ export const homeCards = [
       'Actas de reunión, convocatorias, registro de incidencias, avisos de mantenimiento, runbooks, traspasos y checklists copiables.',
     tags: ['Actas', 'Incidencias', 'Runbooks', 'Copia Rápida'],
     bloques: '13 plantillas con botón Copiar directo',
+  },
+
+  // ── 45–46. Tanda 2: Herramientas Interactivas (Telefonía & Seguridad) ────
+  {
+    id: 'calculadora-telefonia-capacidad',
+    to: '/telefonia/calculadora-capacidad',
+    legacyHref: 'calculadora-telefonia-capacidad.html',
+    category: 'telefonia',
+    categoryLabel: 'Telefonía & VoIP',
+    color: '#06b6d4',
+    colorSoft: 'rgba(6, 182, 212, 0.12)',
+    icon: '🧮',
+    num: 'Guía 45',
+    badge: 'Erlang B / C',
+    title: 'Calculadora Capacidad Telefonía',
+    description:
+      'Dimensionamiento en tiempo real de troncales SIP (Erlang B), agentes de contact center (Erlang C) y ancho de banda por códec.',
+    tags: ['Erlang B', 'Erlang C', 'Ancho de Banda', 'Calculadora'],
+    bloques: '3 calculadoras interactivas + resumen imprimible',
+  },
+  {
+    id: 'entrenamiento-phishing',
+    to: '/soporte/entrenamiento-phishing',
+    legacyHref: 'entrenamiento-phishing.html',
+    category: 'seguridad-soporte',
+    categoryLabel: 'Seguridad & Soporte',
+    color: '#f43f5e',
+    colorSoft: 'rgba(244, 63, 94, 0.12)',
+    icon: '🎣',
+    num: 'Guía 46',
+    badge: 'Simulador Phishing',
+    title: '¿Phishing o Legítimo? Entrena tu Ojo',
+    description:
+      'Simulador interactivo con 9 correos realistas para inspeccionar remitente, enlaces y adjuntos reales antes de decidir.',
+    tags: ['Phishing', 'Inspección Email', 'Ciberseguridad', 'Simulador'],
+    bloques: '9 casos prácticos + puntuación guardada',
   },
 ]

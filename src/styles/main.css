@@ -19,6 +19,8 @@
 @source '../modules/power-apps-alto-volumen';
 @source '../modules/prompts-library';
 @source '../modules/webcad';
+@source '../modules/telefonia-calculadora';
+@source '../modules/entrenamiento-phishing';
 
 /* ── Sistema de Diseño Global Unificado (Centro de Mando) ───────────────── */
 

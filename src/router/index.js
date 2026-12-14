@@ -193,6 +193,12 @@ const routes = [
     component: () => import('../modules/guias-ima/GuiaDocumentoView.vue'),
     props: { slug },
   })),
+  {
+    path: '/telefonia/calculadora-capacidad',
+    name: 'telefonia-calculadora-capacidad',
+    alias: ['/calculadora-telefonia-capacidad.html'],
+    component: () => import('../modules/telefonia-calculadora/CalculadoraTelefoniaView.vue'),
+  },
 
   // ── Seguridad y Soporte TI (4) ──────────────────────────────────────────────
   ...[
@@ -207,6 +213,12 @@ const routes = [
     component: () => import('../modules/guias-ima/GuiaDocumentoView.vue'),
     props: { slug },
   })),
+  {
+    path: '/soporte/entrenamiento-phishing',
+    name: 'soporte-entrenamiento-phishing',
+    alias: ['/entrenamiento-phishing.html'],
+    component: () => import('../modules/entrenamiento-phishing/EntrenamientoPhishingView.vue'),
+  },
 
   // Alias del propio archivo Home original
   {
