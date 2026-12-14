@@ -167,6 +167,13 @@ const categoryCounts = computed(() => {
             <span><strong>{{ homeCards.length }}</strong> Guías Disponibles</span>
           </div>
 
+          <!-- IMA Ibérica Logo -->
+          <img
+            :src="theme === 'dark' ? imaLogoBlanco : imaLogoColor"
+            alt="IMA Ibérica"
+            class="tw:h-8 tw:w-auto tw:object-contain sm:tw:h-9"
+          >
+
           <!-- Theme Switcher -->
           <button
             id="themeToggle"
@@ -179,13 +186,6 @@ const categoryCounts = computed(() => {
           </button>
 
           <div class="tw:hidden tw:h-6 tw:w-px tw:bg-cm-border-soft sm:tw:block" />
-
-          <!-- IMA Ibérica Logo -->
-          <img
-            :src="theme === 'dark' ? imaLogoBlanco : imaLogoColor"
-            alt="IMA Ibérica"
-            class="tw:h-8 tw:w-auto tw:object-contain sm:tw:h-9"
-          >
         </div>
       </div>
     </header>
