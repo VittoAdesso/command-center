@@ -18,7 +18,7 @@ useGuiaViva(rootRef, {
   <div ref="rootRef">
 <div class="topbar">
   <div class="topbar-inner">
-    <div class="brand">📡 Centro de Mando <span class="badge-fam">EXCEL · GUÍA VIVA</span><span class="badge-ver">v1.0 · completa</span></div>
+    <div class="brand">📡 Centro de Mando <span class="badge-fam">EXCEL · GUÍA VIVA</span><span class="badge-ver">completa</span></div>
     <button class="theme-btn" id="themeToggle" aria-label="Cambiar tema">🌙</button>
   </div>
 </div>

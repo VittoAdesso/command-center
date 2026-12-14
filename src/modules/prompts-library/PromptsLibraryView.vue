@@ -407,12 +407,13 @@ function handleImportFile(e) {
               <span
                 class="tw:rounded-full tw:border tw:border-cm-border tw:bg-cm-accent-soft tw:px-2 tw:py-0.5 tw:font-cm-mono tw:text-[10.5px] tw:font-semibold tw:text-cm-accent"
               >
-                v2.0
               </span>
             </div>
             <p class="tw:m-0 tw:font-cm-mono tw:text-[10.5px] tw:text-cm-faint">
               DSI · Catálogo operativo de Prompts
             </p>
+            <br>
+            <strong>Created by: Vittorio ADESSO</strong>
           </div>
         </div>
 

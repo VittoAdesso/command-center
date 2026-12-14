@@ -494,7 +494,7 @@ useGuiaViva(rootRef, {
 
       <div class="prompt-card">
         <span class="prompt-app">Word · Paso 1 → 2</span>
-        <p class="prompt-text"><b>1.</b> «Redacta un primer borrador del procedimiento de escalado de incidencias Sev1.»<br><b>2.</b> «Eleva el documento: hazlo más directo y añade una tabla de tiempos de respuesta por nivel.»</p>
+        <p class="prompt-text"><b>1.</b> «Redacta un primer borrador del procedimiento de escalado de incidencias»<br><b></b> «Eleva el documento: hazlo más directo y añade una tabla de tiempos de respuesta por nivel.»</p>
         <button class="copy-btn">Copiar</button>
       </div>
 

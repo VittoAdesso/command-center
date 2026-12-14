@@ -636,7 +636,8 @@ useGuiaViva(rootRef, {
     <p id="foot-vigencia" style="background:rgba(255,177,61,0.1); border-left:3px solid #ffb13d; border-radius:8px; padding:12px 16px; margin-bottom:18px; color:var(--text); font-size:13.5px; line-height:1.6;"><strong style="color:#ffb13d;">Power Platform incorpora funciones de Copilot en cada producto a un ritmo rápido — lo descrito aquí puede quedar incompleto a medida que Microsoft añade capacidades. Ante cualquier duda, confirma siempre contra el botón "Ver módulo oficial" de la sección correspondiente antes que contra esta guía.</strong></p>
     <span class="section-label">Estado de la guía</span>
     <p style="color:var(--text-dim); margin:6px 0 18px;">Los 4 bloques están construidos y validados contra las rutas oficiales de Microsoft Learn (base del examen PL-900). Power Automate queda fuera de este archivo a propósito — tiene su propio archivo dedicado en Centro de Mando.</p>
-    <p>Esta guía sintetiza y enlaza la documentación oficial de Microsoft Learn; no la sustituye. Todo el contenido está redactado de cero a partir de las rutas y módulos citados — usa los enlaces para verificar o profundizar en cualquier punto. Cerrada el 22 de junio de 2026 · <strong>v1.0</strong> · 4/4 bloques.</p>
+    <p>Esta guía sintetiza y enlaza la documentación oficial de Microsoft Learn; no la sustituye. Todo el contenido está redactado de cero a partir de las rutas y módulos citados — usa los enlaces para verificar o profundizar en cualquier punto.</p>
+    <br>Created by: Vittorio ADESSO</br>
   </footer>
 
 </main>

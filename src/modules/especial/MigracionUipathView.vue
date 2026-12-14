@@ -5,7 +5,7 @@ import { usePageEnv } from '../../composables/usePageEnv'
 const rootRef = ref(null)
 
 usePageEnv({
-  title: 'Migración UiPath → PAD · v1.0',
+  title: 'Migración UiPath → PAD',
   htmlClass: ['mod-migracion-uipath'],
   htmlAttrs: { 'data-theme': 'dark' },
 })
@@ -91,7 +91,7 @@ function copyById(id, btn) {
 ══════════════════════════════ -->
 <nav id="sidebar">
   <div class="nav-header">
-    <div class="nav-version">v1.0 · Migración RPA</div>
+    <div class="nav-version">Migración RPA</div>
     <div class="nav-title">UiPath <span>→</span> PAD</div>
   </div>
 

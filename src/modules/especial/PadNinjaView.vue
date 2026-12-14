@@ -324,7 +324,7 @@ useModuleScript(rootRef, ({ root, on, onCleanup }) => {
       <span>Guía viva de Power Automate · desktop + nube</span>
     </span>
   </div>
-  <span class="ver-pill" title="Versión 22 · guía completa, 22 bloques">v22</span>
+  <span class="ver-pill" title="Versión 22 · guía completa, 22 bloques"></span>
   <div class="bar-spacer"></div>
   <div class="search-wrap">
     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
