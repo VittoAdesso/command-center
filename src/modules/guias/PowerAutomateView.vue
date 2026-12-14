@@ -656,10 +656,10 @@ Acción: "Registrar error y notificar"
 
 <footer>
   <div class="wrap">
-    <p id="foot-vigencia" style="background:rgba(255,177,61,0.1); border-left:3px solid #ffb13d; border-radius:8px; padding:12px 16px; margin-bottom:18px; color:var(--text); font-size:13.5px; line-height:1.6;"><strong style="color:#ffb13d;">⚠ Vigencia del contenido —</strong> última verificación contra fuentes oficiales: <strong>22 de junio de 2026</strong> (4/4 bloques). Power Automate evoluciona rápido (especialmente las funciones de Copilot). Ante cualquier duda, confirma siempre contra el botón "Ver módulo oficial" de la sección correspondiente antes que contra esta guía.</p>
+    <p id="foot-vigencia" style="background:rgba(255,177,61,0.1); border-left:3px solid #ffb13d; border-radius:8px; padding:12px 16px; margin-bottom:18px; color:var(--text); font-size:13.5px; line-height:1.6;"><strong style="color:#ffb13d;">Power Automate evoluciona rápido (especialmente las funciones de Copilot). Ante cualquier duda, confirma siempre contra el botón "Ver módulo oficial" de la sección correspondiente antes que contra esta guía.</strong></p>
     <span class="section-label">Estado de la guía</span>
     <p style="color:var(--text-dim); margin:6px 0 18px;">Guía completa: bloques 1-2 basados en las rutas oficiales PL-900 de Power Automate; bloques 3-4 enriquecidos con conocimiento de CoE, patrones de producción y guía de migración UiPath→PAD.</p>
-    <p>Esta guía sintetiza fuentes oficiales de Microsoft Learn y conocimiento práctico de CoE; no sustituye la documentación oficial. Generada el 22 de junio de 2026 · <strong>v1.0</strong> · 4/4 bloques.</p>
+    <p>Esta guía sintetiza fuentes oficiales de Microsoft Learn y conocimiento práctico de CoE; no sustituye la documentación oficial. · 4/4 bloques.</p>
   </div>
 </footer>
   </div>

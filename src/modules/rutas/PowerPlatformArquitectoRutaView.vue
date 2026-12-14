@@ -61,7 +61,7 @@ import { M } from './data/powerPlatformArquitectoRutaData'
       </li>
     </ul>
     <footer class="tw:text-[0.88rem] tw:text-ruta-mut">
-      <p>Revisa los enlaces cada trimestre. Última verificación: 13 de noviembre de 2026.</p>
+      <p>Created by: <strong>Vittorio ADESSO</strong></p>
     </footer>
   </RutaModule>
 </template>

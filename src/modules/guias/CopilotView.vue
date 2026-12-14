@@ -18,7 +18,7 @@ useGuiaViva(rootRef, {
   <div ref="rootRef">
 <div class="topbar">
   <div class="topbar-inner">
-    <div class="brand">📡 Centro de Mando <span class="badge-fam">MICROSOFT 365 COPILOT · GUÍA VIVA</span><span class="badge-ver" title="Versión del archivo">v1.0 · completa</span></div>
+    <div class="brand">📡 Centro de Mando <span class="badge-fam">MICROSOFT 365 COPILOT · GUÍA VIVA</span><span class="badge-ver" title="Versión del archivo">completa</span></div>
     <button class="theme-btn" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema claro/oscuro">🌙</button>
   </div>
 </div>
@@ -980,10 +980,10 @@ useGuiaViva(rootRef, {
   </section>
 
   <footer>
-    <p id="foot-vigencia" style="background:rgba(255,177,61,0.1); border-left:3px solid #ffb13d; border-radius:8px; padding:12px 16px; margin-bottom:18px; color:var(--text); font-size:13.5px; line-height:1.6;"><strong style="color:#ffb13d;">⚠ Vigencia del contenido —</strong> última verificación contra fuentes oficiales: <strong>21 de junio de 2026</strong> (guía completa, 6/6 bloques). Las funciones de IA de Microsoft 365 Copilot cambian con frecuencia — Agent 365 en particular sigue en versión preliminar y puede evolucionar de forma significativa. Ante cualquier duda, confirma siempre contra el botón "Ver módulo oficial" de la sección correspondiente antes que contra esta guía.</p>
+    <p id="foot-vigencia" style="background:rgba(255,177,61,0.1); border-left:3px solid #ffb13d; border-radius:8px; padding:12px 16px; margin-bottom:18px; color:var(--text); font-size:13.5px; line-height:1.6;"><strong style="color:#ffb13d;">Las funciones de IA de Microsoft 365 Copilot cambian con frecuencia — Agent 365 en particular sigue en versión preliminar y puede evolucionar de forma significativa. Ante cualquier duda, confirma siempre contra el botón "Ver módulo oficial" de la sección correspondiente antes que contra esta guía.</strong></p>
     <span class="section-label">Guía Copilot completa</span>
     <p style="color:var(--text-dim); margin:6px 0 18px;">Los 6 bloques están construidos y validados contra fuentes oficiales — esta guía de Microsoft 365 Copilot queda cerrada. El siguiente paso en Centro de Mando es el tema Power Platform, como archivo independiente (<code>centro-mando-power-platform-entrenamiento.html</code>) cuando quieras arrancarlo.</p>
-    <p>Esta guía sintetiza y enlaza la documentación oficial de Microsoft Learn; no la sustituye. Todo el contenido está redactado de cero a partir de las rutas y módulos citados — usa los enlaces para verificar o profundizar en cualquier punto. Generado el 21 de junio de 2026 · <strong>v1.0</strong> · 6/6 bloques.</p>
+    <p>Esta guía sintetiza y enlaza la documentación oficial de Microsoft Learn; no la sustituye. Todo el contenido está redactado de cero a partir de las rutas y módulos citados — usa los enlaces para verificar o profundizar en cualquier punto. · 6/6 bloques.</p>
   </footer>
 
 </main>

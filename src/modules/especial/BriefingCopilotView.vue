@@ -290,7 +290,7 @@ useModuleScript(rootRef, ({ root }) => {
 <footer>
   <div class="wrap foot">
     <div>Microsoft 365 Copilot · Guía rápida de uso<span class="dot">·</span>IMA Ibérica</div>
-    <div class="sig">Creado por&nbsp;<b>Equipo DSI · IA y Automatización</b><span class="vbadge">v1.0</span><span class="fdate" id="fecha"></span></div>
+    <div class="sig">Creado por&nbsp;<b><STROng>Vittorio ADESSO</STROng>· DSI · IA y Automatización</b><span class="vbadge"></span><span class="fdate" id="fecha"></span></div>
   </div>
 </footer>
   </div>

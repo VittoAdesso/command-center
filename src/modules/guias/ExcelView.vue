@@ -580,9 +580,9 @@ useGuiaViva(rootRef, {
         <p class="subhead">▸ TEXTO — formatear cualquier valor como texto</p>
         <div class="sub-body">
 <pre class="xl"><span class="cm">-- Fecha como texto con formato específico</span>
-=TEXTO(HOY(), "dd/mm/yyyy")          <span class="cm">→ "22/06/2026"</span>
+=TEXTO(HOY(), "dd/mm/yyyy")          <span class="cm">→ "01/01/2027"</span>
 =TEXTO(HOY(), "dddd, d de mmmm")     <span class="cm">→ "lunes, 22 de junio"</span>
-=TEXTO(HOY(), "mmmm yyyy")           <span class="cm">→ "junio 2026"</span>
+=TEXTO(HOY(), "mmmm yyyy")           <span class="cm">→ "enero 2027"</span>
 
 <span class="cm">-- Número con formato (útil para concatenar en textos)</span>
 =TEXTO(1234567.89, "#.##0,00 €")     <span class="cm">→ "1.234.567,89 €"</span>
@@ -590,7 +590,7 @@ useGuiaViva(rootRef, {
 
 <span class="cm">-- Caso muy habitual: crear etiquetas para gráficos o informes</span>
 ="Ventas "&TEXTO(MES_ACTUAL,"mmmm yyyy")&": "&TEXTO(ImporteTotal,"#.##0 €")
-<span class="cm">→ "Ventas junio 2026: 145.230 €"</span></pre>
+<span class="cm">→ "Ventas junio 2027: 145.230 €"</span></pre>
         </div>
 
       </div>
@@ -657,10 +657,10 @@ useGuiaViva(rootRef, {
 
 <footer>
   <div class="wrap">
-    <p style="background:rgba(255,177,61,0.1);border-left:3px solid #ffb13d;border-radius:8px;padding:12px 16px;margin-bottom:18px;color:var(--text);font-size:13.5px;line-height:1.6;"><strong style="color:#ffb13d;">⚠ Vigencia —</strong> última verificación: <strong>22 de junio de 2026</strong>. Las funciones de arrays dinámicos (FILTER, SORT, UNIQUE, SEQUENCE) y XLOOKUP requieren Excel 365 o Excel 2021+. Copilot en Excel requiere licencia M365 Copilot.</p>
+    <p style="background:rgba(255,177,61,0.1);border-left:3px solid #ffb13d;border-radius:8px;padding:12px 16px;margin-bottom:18px;color:var(--text);font-size:13.5px;line-height:1.6;"><strong style="color:#ffb13d;">Las funciones de arrays dinámicos (FILTER, SORT, UNIQUE, SEQUENCE) y XLOOKUP requieren Excel 365 o Excel 2021+. Copilot en Excel requiere licencia M365 Copilot.</strong></p>
     <span class="section-label">Estado de la guía</span>
     <p style="color:var(--text-dim);margin:6px 0 18px;">5 bloques completos: tablas formateadas, rangos con nombre, validación y atajos; XLOOKUP, IFS, SUMIFS/COUNTIFS, fórmulas de texto/fecha y arrays dinámicos; tablas dinámicas, Power Query y Power Pivot; Excel en el ecosistema (Excel vs Power BI, Power Automate, Copilot, buenas prácticas); y el bloque de fórmulas que dan guerra — BUSCARV explicado parámetro a parámetro, SI.ERROR, SUMAPRODUCTO, INDICE+COINCIDIR, fórmulas anidadas y Copilot en profundidad.</p>
-    <p>Generada el 22 de junio de 2026 · <strong>v1.0</strong> · 5/5 bloques.</p>
+    <p>5/5 bloques.</p>
   </div>
 </footer>
   </div>

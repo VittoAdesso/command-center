@@ -130,7 +130,7 @@ function copyById(id, btn) {
 <!-- ── 00. INTRO ── -->
 <div class="section active" id="s-intro">
   <div class="hero">
-    <div class="hero-pill">📘 Guía completa · v1.0</div>
+    <div class="hero-pill">📘 Guía completa</div>
     <h1>Migra UiPath a <em>Power Automate Desktop</em><br>sin pagar a nadie</h1>
     <p>Manual paso a paso con kit de prompts para Copilot. Sin experiencia previa. Sin riesgo de romper nada.</p>
   </div>

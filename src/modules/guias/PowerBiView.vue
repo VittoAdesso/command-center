@@ -504,10 +504,10 @@ Ingresos Calculados  = SUMX(Ventas, Ventas[Cantidad] * Ventas[PrecioUnitario] * 
 
 <footer>
   <div class="wrap">
-    <p style="background:rgba(255,177,61,0.1);border-left:3px solid #ffb13d;border-radius:8px;padding:12px 16px;margin-bottom:18px;color:var(--text);font-size:13.5px;line-height:1.6;"><strong style="color:#ffb13d;">⚠ Vigencia —</strong> última verificación: <strong>22 de junio de 2026</strong>. Power BI evoluciona rápido (Copilot, Fabric, nuevas funciones). Confirma siempre contra los módulos oficiales enlazados antes que contra esta guía.</p>
+    <p style="background:rgba(255,177,61,0.1);border-left:3px solid #ffb13d;border-radius:8px;padding:12px 16px;margin-bottom:18px;color:var(--text);font-size:13.5px;line-height:1.6;"><strong style="color:#ffb13d;">Power BI evoluciona rápido (Copilot, Fabric, nuevas funciones). Confirma siempre contra los módulos oficiales enlazados antes que contra esta guía.</strong></p>
     <span class="section-label">Estado de la guía</span>
     <p style="color:var(--text-dim);margin:6px 0 18px;">4 bloques completos: fundamentos y datos (componentes, flujo, modos de almacenamiento), modelar y preparar (esquema estrella, relaciones, Calendario, Power Query con código M), visualizar y analizar (tipos de visual, filtros 5 niveles, DAX con código real, servicio y Copilot), y gobernanza CoE (naming, documentación, checklist de entrega). Construida sobre las rutas DP-605 y PL-300 de Microsoft Learn, enriquecida con conocimiento de CoE.</p>
-    <p>Generada el 22 de junio de 2026 · <strong>v1.0</strong> · 4/4 bloques.</p>
+    <p>4/4 bloques</p>
   </div>
 </footer>
   </div>
