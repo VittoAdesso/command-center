@@ -2,14 +2,14 @@
 <header
   class="tw:sticky tw:top-0 tw:z-40 tw:border-b tw:border-cm-border-soft tw:backdrop-blur-xl tw:[background:color-mix(in_srgb,var(--cm-bg)_82%,transparent)]"
 >
-  <div class="tw:mx-auto tw:flex tw:max-w-7xl tw:items-center tw:justify-between tw:px-4 tw:py-3 tw:sm:px-6">
+  <div class="tw:mx-auto tw:flex tw:max-w-7xl tw:items-center tw:justify-between tw:px-4 tw:py-3 sm:tw:px-6">
     <!-- Logo IMA Ibérica & DSI Academy Branding -->
     <div class="tw:flex tw:items-center tw:gap-3.5">
       <img
         :src="currentLogo"
         alt="IMA Ibérica Asistencia"
         :style="logoStyle"
-      />
+      >
 
       <!-- Separador vertical elegante -->
       <div
@@ -300,7 +300,7 @@
       :src="currentLogo"
       alt="IMA Ibérica Asistencia"
       :style="{ ...logoStyle, height: '32px', opacity: 0.85 }"
-    />
+    >
     <p class="tw:m-0">
       DSI Academy · Centro de Mando · Sistema Modular Unificado - IMA Ibérica
     </p>
