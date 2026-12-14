@@ -18,7 +18,7 @@ useGuiaViva(rootRef, {
   <div ref="rootRef">
 <div class="topbar">
   <div class="topbar-inner">
-    <div class="brand">📡 Centro de Mando <span class="badge-fam">POWER AUTOMATE · GUÍA VIVA</span><span class="badge-ver badge-ver--wip" title="Versión del archivo">v0.1 · en construcción</span></div>
+    <div class="brand">📡 Centro de Mando <span class="badge-fam">POWER AUTOMATE · GUÍA VIVA</span><span class="badge-ver badge-ver--wip" title="Versión del archivo"></span></div>
     <button class="theme-btn" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema claro/oscuro">🌙</button>
   </div>
 </div>
