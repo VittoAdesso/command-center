@@ -522,6 +522,17 @@ html.mod-infra-guia *::after {
   border-radius: 6px;
   overflow-wrap: anywhere;
 }
+.infra-content kbd {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.84em;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-bottom-width: 2px;
+  color: var(--text);
+  padding: 1px 6px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
 .infra-content pre {
   position: relative;
   background: var(--bg-elev);

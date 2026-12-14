@@ -138,7 +138,7 @@ const routes = [
     component: () => import('../modules/webcad/WebCADStudioView.vue'),
   },
 
-  // ── Sistemas e Infraestructura (10) ─────────────────────────────────────────
+  // ── Sistemas e Infraestructura (11) ─────────────────────────────────────────
   ...[
     ['actualizaciones-parches', 'actualizaciones-parches-IMA.html'],
     ['backup-monitorizacion', 'backup-monitorizacion-basico-IMA.html'],
@@ -146,6 +146,7 @@ const routes = [
     ['powershell-basico', 'powershell-basico-IMA.html'],
     ['linux-usuarios-permisos', 'linux-usuarios-permisos-IMA.html'],
     ['windows-server-ad', 'windows-server-ad-basico-IMA.html'],
+    ['windows-server-gpo-dns-dhcp', 'windows-server-gpo-dns-dhcp.html'],
     ['proxmox-basico', 'proxmox-basico.html'],
     ['vmware-basico', 'vmware-basico-IMA.html'],
     ['virtualizacion-cluster-ha', 'virtualizacion-cluster-ha-IMA.html'],
@@ -153,6 +154,25 @@ const routes = [
   ].map(([slug, legacy]) => ({
     path: `/sistemas/${slug}`,
     name: `sistemas-${slug}`,
+    alias: [`/${legacy}`, `/${slug}.html`],
+    component: () => import('../modules/guias-ima/GuiaDocumentoView.vue'),
+    props: { slug },
+  })),
+
+  // ── Productividad M365 & Servicios Generales (SSGG) ─────────────────────────
+  {
+    path: '/copilot/outlook-teams-productividad',
+    name: 'outlook-teams-productividad',
+    alias: ['/outlook-teams-productividad.html'],
+    component: () => import('../modules/guias-ima/GuiaDocumentoView.vue'),
+    props: { slug: 'outlook-teams-productividad' },
+  },
+  ...[
+    ['servicios-generales-herramientas', 'servicios-generales-herramientas.html'],
+    ['plantillas-listas-para-usar', 'plantillas-listas-para-usar.html'],
+  ].map(([slug, legacy]) => ({
+    path: `/ssgg/${slug}`,
+    name: `ssgg-${slug}`,
     alias: [`/${legacy}`, `/${slug}.html`],
     component: () => import('../modules/guias-ima/GuiaDocumentoView.vue'),
     props: { slug },

@@ -19,6 +19,10 @@ const loaders = {
   'contrasenas-keepass': () => import('./data/contrasenas-keepass.js'),
   'gestion-incidencias-itil': () => import('./data/gestion-incidencias-itil.js'),
   'glpi-guia': () => import('./data/glpi-guia.js'),
+  'windows-server-gpo-dns-dhcp': () => import('./data/windows-server-gpo-dns-dhcp.js'),
+  'outlook-teams-productividad': () => import('./data/outlook-teams-productividad.js'),
+  'servicios-generales-herramientas': () => import('./data/servicios-generales-herramientas.js'),
+  'plantillas-listas-para-usar': () => import('./data/plantillas-listas-para-usar.js'),
 }
 
 export async function getInfraGuide(slug) {
