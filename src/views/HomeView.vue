@@ -232,7 +232,7 @@ const categoryCounts = computed(() => {
           </div>
           <div class="tw:rounded-xl tw:border tw:border-cm-border-soft tw:bg-cm-card/70 tw:p-3 tw:backdrop-blur-sm">
             <div class="tw:font-cm-display tw:text-xl tw:font-bold tw:text-cm-text">{{ categories.length - 1 }} Áreas</div>
-            <div class="tw:font-cm-mono tw:text-[11px] tw:text-cm-faint">Especialización Tech</div>
+            <div class="tw:font-cm-mono tw:text-[11px] tw:text-cm-faint">Especialización</div>
           </div>
           <div class="tw:rounded-xl tw:border tw:border-cm-border-soft tw:bg-cm-card/70 tw:p-3 tw:backdrop-blur-sm">
             <div class="tw:font-cm-display tw:text-xl tw:font-bold tw:text-cm-text">100%</div>
