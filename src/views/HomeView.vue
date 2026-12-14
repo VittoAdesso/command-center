@@ -432,6 +432,7 @@ const categoryCounts = computed(() => {
         <p class="tw:m-0">
           DSI Academy · Centro de Mando · Sistema Modular Unificado - IMA Ibérica
         </p>
+        <br><strong>Created by VITTORIO ADESSO</strong>
       </footer>
     </main>
   </div>
