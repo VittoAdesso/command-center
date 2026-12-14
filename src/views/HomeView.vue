@@ -2,52 +2,14 @@
 <header
   class="tw:sticky tw:top-0 tw:z-40 tw:border-b tw:border-cm-border-soft tw:backdrop-blur-xl tw:[background:color-mix(in_srgb,var(--cm-bg)_82%,transparent)]"
 >
-  <div class="tw:mx-auto tw:flex tw:max-w-7xl tw:items-center tw:justify-between tw:px-4 tw:py-3 sm:tw:px-6">
-    <!-- Logo IMA Ibérica SVG Inline & DSI Academy Branding -->
-    <div class="tw:flex tw:items-center tw:gap-3.5">
-      <svg
-        viewBox="0 0 320 90"
-        xmlns="http://www.w3.org/2000/svg"
-        :style="{ height: '36px', width: 'auto', display: 'block', color: brandColor }"
-        role="img"
-        aria-label="IMA Ibérica Asistencia"
-      >
-        <!-- Isotipo IMA -->
-        <circle cx="52" cy="24" r="16" fill="currentColor" />
-        <path d="M34 27 L10 68 L27 68 L43 41 A20 20 0 0 1 34 27 Z" fill="currentColor" />
-        <path d="M47 44 L33 68 L45 68 L57 45 A20 20 0 0 1 47 44 Z" fill="currentColor" />
-        <path d="M71 29 A20 20 0 0 1 61 44 L50 68 L74 68 C80 68 83 62 81 56 L71 29 Z" fill="currentColor" />
-        <!-- Tipografía corporativa -->
-        <text
-          x="98"
-          y="33"
-          fill="currentColor"
-          font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
-          font-weight="800"
-          font-size="23"
-          letter-spacing="1"
-        >
-          IMA IBÉRICA
-        </text>
-        <text
-          x="98"
-          y="64"
-          fill="currentColor"
-          font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
-          font-weight="900"
-          font-size="29"
-          letter-spacing="1.5"
-        >
-          ASISTENCIA
-        </text>
-      </svg>
-
-      <!-- Separador vertical -->
+  <div class="tw:mx-auto tw:flex tw:max-w-7xl tw:items-center tw:justify-between tw:px-4 tw:py-3.5 sm:tw:px-6">
+    <!-- Logo & Branding -->
+    <div class="tw:flex tw:items-center tw:gap-3">
       <div
-        style="height: 28px; width: 1px; background-color: currentColor; opacity: 0.2;"
-        aria-hidden="true"
-      />
-
+        class="tw:flex tw:h-9 tw:w-9 tw:items-center tw:justify-center tw:rounded-xl tw:border tw:border-cm-border tw:bg-cm-elev tw:text-lg tw:shadow-sm"
+      >
+        📡
+      </div>
       <div>
         <div class="tw:flex tw:items-center tw:gap-2">
           <span class="tw:font-cm-display tw:text-base tw:font-extrabold tw:tracking-tight tw:text-cm-text sm:tw:text-lg">
@@ -61,7 +23,7 @@
           </span>
         </div>
         <p class="tw:m-0 tw:hidden tw:font-cm-mono tw:text-[10px] tw:text-cm-faint sm:tw:block">
-          DSI · HUB TÉCNICO DE IA &amp; AUTOMATIZACIÓN
+          DSI · HUB TÉCNICO DE IA & AUTOMATIZACIÓN
         </p>
       </div>
     </div>
@@ -116,8 +78,8 @@
 
     <!-- Subtitle -->
     <p class="tw:mx-auto tw:mt-0 tw:mb-8 tw:max-w-2xl tw:text-base tw:leading-relaxed tw:text-cm-dim sm:tw:text-lg">
-      Aprende, especialízate y desarrolla tus capacidades tecnológicas.
-      <br> Un ecosistema integral de formación, conocimiento y excelencia técnica para <b>DSI &amp; SSGG de IMA Ibérica</b>.
+      Aprende, especialízate y desarrolla tus capacidades tecnológicas. 
+      <br> Un ecosistema integral de formación, conocimiento y excelencia técnica para <b>DSI & SSGG de IMA Ibérica</b>.
     </p>
 
     <!-- Stats Chips Row -->
