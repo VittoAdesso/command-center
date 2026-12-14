@@ -218,7 +218,8 @@ const categoryCounts = computed(() => {
         <!-- Subtitle -->
         <p class="tw:mx-auto tw:mt-0 tw:mb-8 tw:max-w-2xl tw:text-base tw:leading-relaxed tw:text-cm-dim sm:tw:text-lg">
           Aprende, especialízate y desarrolla tus capacidades tecnológicas.
-          <br>Un ecosistema integral de formación, conocimiento y excelencia técnica para <b>DSI &amp; SSGG de IMA Ibérica</b>.
+          <br>Un ecosistema integral de formación, conocimiento y excelencia técnica para <br>
+          <b>DSI &amp; SSGG de IMA Ibérica</b>.
         </p>
 
         <!-- Stats Chips Row -->
