@@ -133,17 +133,12 @@ const categoryCounts = computed(() => {
     >
       <div class="tw:mx-auto tw:flex tw:max-w-7xl tw:items-center tw:justify-between tw:px-4 tw:py-3.5 sm:tw:px-6">
         <!-- Logo & Branding -->
-        <div class="tw:flex tw:items-center tw:gap-3.5">
+        <div class="tw:flex tw:items-center tw:gap-3">
           <div
-            class="tw:flex tw:h-10 tw:items-center tw:justify-center tw:rounded-xl tw:border tw:border-cm-border-soft tw:bg-cm-elev tw:px-2.5 tw:py-1.5 tw:shadow-sm"
+            class="tw:flex tw:h-9 tw:w-9 tw:items-center tw:justify-center tw:rounded-xl tw:border tw:border-cm-border tw:bg-cm-elev tw:text-lg tw:shadow-sm"
           >
-            <img
-              :src="theme === 'dark' ? imaLogoBlanco : imaLogoColor"
-              alt="IMA Ibérica"
-              class="tw:h-6 tw:w-auto tw:object-contain"
-            >
+            📡
           </div>
-          <div class="tw:hidden tw:h-6 tw:w-px tw:bg-cm-border-soft sm:tw:block" />
           <div>
             <div class="tw:flex tw:items-center tw:gap-2">
               <span class="tw:font-cm-display tw:text-base tw:font-extrabold tw:tracking-tight tw:text-cm-text sm:tw:text-lg">
@@ -162,7 +157,7 @@ const categoryCounts = computed(() => {
           </div>
         </div>
 
-        <!-- Header Actions -->
+        <!-- Header Actions & IMA Ibérica Logo -->
         <div class="tw:flex tw:items-center tw:gap-3">
           <!-- Total Guides Pill -->
           <div
@@ -182,6 +177,15 @@ const categoryCounts = computed(() => {
           >
             <span aria-hidden="true">{{ theme === 'dark' ? '🌙' : '☀️' }}</span>
           </button>
+
+          <div class="tw:hidden tw:h-6 tw:w-px tw:bg-cm-border-soft sm:tw:block" />
+
+          <!-- IMA Ibérica Logo -->
+          <img
+            :src="theme === 'dark' ? imaLogoBlanco : imaLogoColor"
+            alt="IMA Ibérica"
+            class="tw:h-8 tw:w-auto tw:object-contain sm:tw:h-9"
+          >
         </div>
       </div>
     </header>
